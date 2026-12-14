@@ -1,0 +1,162 @@
+{
+  "header": {
+    "school_name": "KARNATAKA VIDYA MANDIR COMPOSITE PU COLLEGE, BENGALURU",
+    "exam_title": "PRE-PREPARATORY TRILINGUAL ASSESSMENT — 2026",
+    "subject": "General Studies & Languages (English / ಕನ್ನಡ / हिन्दी)",
+    "class_name": "Class X / SSLC",
+    "max_marks": 25,
+    "duration": "1 Hour 30 Minutes",
+    "instructions": [
+      "All questions are compulsory; internal choices are provided in Section III.",
+      "ಪ್ರಶ್ನೆಗಳಿಗೆ ಸ್ಪಷ್ಟವಾಗಿ ಮತ್ತು ಕ್ರಮಬದ್ಧವಾಗಿ ಉತ್ತರಿಸಿ. (Answer all questions clearly and neatly.)",
+      "सभी प्रश्नों के उत्तर निर्देशानुसार स्पष्ट अक्षरों में लिखिए।"
+    ]
+  },
+  "sections": [
+    {
+      "label": "I",
+      "title": "Multiple Choice Questions / ಬಹುಆಯ್ಕೆ ಪ್ರಶ್ನೆಗಳು",
+      "marks_note": "4 x 1 = 4",
+      "questions": [
+        {
+          "type": "mcq",
+          "num": "1",
+          "text": "Which physical quantity has the SI unit newton (N)?",
+          "options": [
+            "Work",
+            "Force",
+            "Momentum",
+            "Power"
+          ],
+          "marks": 1
+        },
+        {
+          "type": "mcq",
+          "num": "2",
+          "text": "ಕರ್ನಾಟಕದ ಕೃಷ್ಣರಾಜಸಾಗರ ಅಣೆಕಟ್ಟನ್ನು ಯಾವ ನದಿಗೆ ಅಡ್ಡಲಾಗಿ ಕಟ್ಟಲಾಗಿದೆ?",
+          "options": [
+            "ತುಂಗಭದ್ರಾ",
+            "ಕಾವೇರಿ",
+            "ಶರಾವತಿ",
+            "ಕೃಷ್ಣಾ"
+          ],
+          "marks": 1
+        },
+        {
+          "type": "mcq",
+          "num": "3",
+          "text": "निम्नलिखित में से कौन-सा शब्द 'पर्यावरण संरक्षण' से संबंधित है?",
+          "options": [
+            "वृक्षारोपण",
+            "प्रदूषण",
+            "अतिक्रमण",
+            "उत्सर्जन"
+          ],
+          "marks": 1
+        },
+        {
+          "type": "mcq",
+          "num": "4",
+          "text": "Identify the National Motto: ಸತ್ಯಮೇವ ಜಯತೇ / सत्यमेव जयते is taken from:",
+          "options": [
+            "Rigveda",
+            "Mundaka Upanishad",
+            "Bhagavad Gita",
+            "Arthashastra"
+          ],
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "label": "II",
+      "title": "Short Answer & Matching / ಸಂಕ್ಷಿಪ್ತ ಉತ್ತರಗಳು ಮತ್ತು ಹೊಂದಿಸಿ ಬರೆಯಿರಿ",
+      "marks_note": "11 Marks",
+      "questions": [
+        {
+          "type": "standard",
+          "num": "5",
+          "text": "Explain the principle of conservation of linear momentum and solve:",
+          "sub_parts": [
+            {
+              "label": "a",
+              "text": "State the law of conservation of linear momentum.",
+              "marks": 1.5
+            },
+            {
+              "label": "b",
+              "text": "A 2 kg trolley moving at 3 m/s collides with a stationary 1 kg trolley and they stick together. Find their common velocity.",
+              "marks": 1.5
+            }
+          ],
+          "marks": 3
+        },
+        {
+          "type": "standard",
+          "num": "6",
+          "text": "ರಾಷ್ಟ್ರೀಯ ಸ್ವಾತಂತ್ರ್ಯ ಸಂಗ್ರಾಮದಲ್ಲಿ ಕರ್ನಾಟಕದ ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಮಹಿಳೆಯರ ಪಾತ್ರವನ್ನು ಎರಡು ಪ್ರಮುಖ ಅಂಶಗಳಲ್ಲಿ ವಿವರಿಸಿ.",
+          "marks": 2
+        },
+        {
+          "type": "standard",
+          "num": "7",
+          "text": "वैज्ञानिक दृष्टिकोण तथा भारतीय साहित्य के विकास में मातृभाषा के महत्व पर संक्षिप्त टिप्पणी लिखिए।",
+          "marks": 2
+        },
+        {
+          "type": "match_following",
+          "num": "8",
+          "prompt": "Match the literary works / scientific terms in Column A with Column B (ಹೊಂದಿಸಿ ಬರೆಯಿರಿ / सही मिलान कीजिए):",
+          "left_column": [
+            "ಜ್ಞಾನಪೀಠ ಪ್ರಶಸ್ತಿ — ಶ್ರೀ ರಾಮಾಯಣ ದರ್ಶನಂ",
+            "द्रव्यमान (Mass) — SI Unit",
+            "गोदान (Godaan) — उपन्यास",
+            "Acceleration due to gravity (g)"
+          ],
+          "right_column": [
+            "a) Kilogram (kg)",
+            "b) ಕುವೆಂಪು (Kuvempu)",
+            "c) 9.8 m/s²",
+            "d) मुंशी प्रेमचंद"
+          ],
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "label": "III",
+      "title": "Long Answer Questions (Internal Choice) / ದೀರ್ಘ ಉತ್ತರದ ಪ್ರಶ್ನೆಗಳು",
+      "marks_note": "2 x 5 = 10",
+      "questions": [
+        {
+          "type": "or_group",
+          "num": "9",
+          "choices": [
+            {
+              "text": "Describe the structure and functions of the Indian Parliament, highlighting the roles of the Lok Sabha and the Rajya Sabha.",
+              "marks": 5
+            },
+            {
+              "text": "ಭಾರತದ ಸಂವಿಧಾನದ ಪ್ರಸ್ತಾವನೆಯಲ್ಲಿರುವ 'ಸಾರ್ವಭೌಮ, ಸಮಾಜವಾದಿ, ಜಾತ್ಯತೀತ, ಪ್ರಜಾಸತ್ತಾತ್ಮಕ ಗಣರಾಜ್ಯ' ಎಂಬ ತತ್ವಗಳ ಮಹತ್ವವನ್ನು ಸಂಸ್ಕೃತಿ ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯದ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ವಿಶ್ಲೇಷಿಸಿ.",
+              "marks": 5
+            }
+          ]
+        },
+        {
+          "type": "or_group",
+          "num": "10",
+          "choices": [
+            {
+              "text": "भारत में स्वतंत्रता आंदोलन के दौरान असहयोग और सविनय अवज्ञा आंदोलनों के सामाजिक तथा आर्थिक प्रभावों का विस्तारपूर्वक वर्णन कीजिए।",
+              "marks": 5
+            },
+            {
+              "text": "Compare rainwater harvesting practices in ancient Karnataka (ಕಲ್ಯಾಣಿ ಮತ್ತು ಕೆರೆ ವ್ಯವಸ್ಥೆ) with traditional stepwells in North India (बावड़ी और जोहड़ संरक्षण).",
+              "marks": 5
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
